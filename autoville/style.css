@@ -1,1 +1,9 @@
-body {}
+:root { color-scheme: light dark; }
+body { font: 17px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1 { font-size: 1.8rem; margin-bottom: .2rem; }
+h2 { font-size: 1.2rem; margin-top: 2rem; }
+nav { margin: 1rem 0 2rem; }
+nav a { margin-right: 1rem; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: .45rem .6rem; border-bottom: 1px solid #8884; vertical-align: top; }
+.muted { opacity: .7; font-size: .9rem; }
